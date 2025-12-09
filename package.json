@@ -1,0 +1,32 @@
+{
+  "name": "iotradercontract",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "compile": "hardhat compile",
+    "test": "hardhat test",
+    "test:polygon": "hardhat test test/polygon.integration.test.js",
+    "test:polygon:fork": "FORK_POLYGON=true hardhat test test/polygon.integration.test.js",
+    "test:all": "FORK_POLYGON=true hardhat test test/IOTraderPrediction.test.js test/polygon.integration.test.js",
+    "test:mainnet": "hardhat test test/mainnet.integration.test.js",
+    "test:mainnet:fork": "FORK_MAINNET=true hardhat test test/mainnet.integration.test.js",
+    "deploy": "hardhat run scripts/deploy.js",
+    "deploy:polygon": "hardhat run scripts/deploy.js --network polygon",
+    "deploy:mainnet": "hardhat run scripts/deploy.js --network mainnet",
+    "add-usdt": "hardhat run scripts/add-usdt.js",
+    "test:polygon:script": "hardhat run scripts/test-polygon.js --network polygon",
+    "test:mainnet:script": "hardhat run scripts/test-mainnet.js",
+    "node": "hardhat node"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "devDependencies": {
+    "@chainlink/contracts": "^1.5.0",
+    "@nomicfoundation/hardhat-toolbox": "^5.0.0",
+    "@openzeppelin/contracts": "^5.4.0",
+    "dotenv": "^17.2.3",
+    "hardhat": "^2.27.1"
+  }
+}
